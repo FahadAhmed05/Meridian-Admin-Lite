@@ -1,0 +1,17 @@
+# Netlify configuration for Meridian Admin Lite.
+#
+# Deploy from the Netlify dashboard: connect this repo and Netlify
+# auto-detects the Next.js app. No environment variables are needed — the
+# demo runs entirely in the browser on deterministic mock data.
+
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "22"
+  NPM_FLAGS = "--no-audit --no-fund"
+
+# The app is fully static (all routes prerendered), so no server functions
+# or redirects are required. Keep the SPA-style fallback off: unknown paths
+# should serve the styled 404 page, not the homepage.
