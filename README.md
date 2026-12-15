@@ -39,11 +39,7 @@ dashboards, user management, auth pages, and the ⌘K palette.
 > Pro **$149** (up to 5 projects + AI-agent rules pack + priority
 > support).
 >
-> **Buy it here:** https://meridian-admin.gumroad.com/l/meridian-admin
->
-> ⚠️ **PLACEHOLDER LINK — the Gumroad listing is not live yet.** This
-> URL will be replaced with the real listing URL when it is published.
-> Until then, this Lite is fully usable on its own under MIT.
+> **Buy it here:** https://getmeridianadmin.gumroad.com/l/meridian-admin
 
 ## Run it
 
