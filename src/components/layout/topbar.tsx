@@ -36,8 +36,8 @@ export function Topbar({
   const unread = items.filter((n) => !n.read).length;
 
   return (
-    <header className="sticky top-0 z-30 flex h-16 shrink-0 items-center gap-2 border-b bg-background/80 px-4 backdrop-blur sm:px-6">
-      <Button variant="ghost" size="icon" className="md:hidden" onClick={onOpenMobile} aria-label="Open menu">
+    <header className="sticky top-0 z-30 flex h-16 shrink-0 items-center gap-1 border-b bg-background/80 px-2 backdrop-blur sm:gap-2 sm:px-6">
+      <Button variant="ghost" size="icon" className="size-8 shrink-0 sm:size-9 md:hidden" onClick={onOpenMobile} aria-label="Open menu">
         <Menu className="size-5" />
       </Button>
       <Button
@@ -51,7 +51,7 @@ export function Topbar({
       </Button>
 
       <div className="min-w-0 flex-1">
-        <h1 className="truncate text-base font-semibold leading-tight sm:text-lg">{page.title}</h1>
+        <h1 className="truncate text-[15px] font-semibold leading-tight sm:text-lg">{page.title}</h1>
         <p className="hidden truncate text-xs text-muted-foreground sm:block">{page.subtitle}</p>
       </div>
 
@@ -59,7 +59,7 @@ export function Topbar({
 
       <DropdownMenu>
         <DropdownMenuTrigger>
-          <Button variant="ghost" size="icon" className="relative" aria-label="Notifications">
+          <Button variant="ghost" size="icon" className="relative size-8 shrink-0 sm:size-9" aria-label="Notifications">
             <Bell className="size-4" />
             {unread > 0 && (
               <span className="absolute right-1.5 top-1.5 flex size-2 rounded-full bg-destructive ring-2 ring-background" />
@@ -97,7 +97,7 @@ export function Topbar({
         </DropdownMenuContent>
       </DropdownMenu>
 
-      <div className="ml-1 flex items-center gap-2.5 border-l py-1 pl-3 pr-1">
+      <div className="flex items-center gap-2.5 py-1 pl-1 pr-1 sm:ml-1 sm:border-l sm:pl-3">
         <Avatar name="Alex Morgan" />
         <span className="hidden leading-tight lg:block">
           <span className="block text-left text-sm font-medium">Alex Morgan</span>

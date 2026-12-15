@@ -1,8 +1,9 @@
 # Netlify configuration for Meridian Admin Lite.
 #
-# Deploy from the Netlify dashboard: connect this repo and Netlify
-# auto-detects the Next.js app. No environment variables are needed — the
-# demo runs entirely in the browser on deterministic mock data.
+# Deploy from the Netlify dashboard: connect your Git repo and Netlify
+# auto-detects the Next.js app and installs its Next.js runtime. Git-connected
+# deploys are required — drag-and-drop of the `.next` folder does not work.
+# No environment variables are needed — the demo runs entirely in the browser on deterministic mock data.
 
 [build]
   command = "npm run build"

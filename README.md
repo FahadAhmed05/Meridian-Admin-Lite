@@ -5,6 +5,11 @@ TypeScript, Tailwind CSS v4, Recharts charts, sortable data tables, and
 dark + light mode. Runs entirely in the browser on deterministic demo
 data — no backend needed.
 
+**▶ Live demo of the full version:** https://meridian-admin-demo.netlify.app/
+
+Switch workspaces in the topbar — every page re-reads its data per tenant.
+That multi-tenant foundation is what the full version adds.
+
 ## What's in Lite
 
 - **Analytics dashboard (`/`)** — revenue area chart, traffic donut,
@@ -49,9 +54,12 @@ npm run build      # production build
 npm start          # serve the production build
 ```
 
-Deploy anywhere static Next.js runs — Netlify, Vercel, or your own
-server. `netlify.toml` is included (build: `npm run build`, publish:
-`.next`).
+Requires Node.js 20.9 or newer. No accounts, API keys or `.env` file
+needed — `npm install && npm run dev` and it runs.
+
+Deploy anywhere Next.js runs — Netlify (Git-connected deploy), Vercel,
+or your own server. `netlify.toml` is included (build: `npm run build`,
+publish: `.next`).
 
 ## Stack
 

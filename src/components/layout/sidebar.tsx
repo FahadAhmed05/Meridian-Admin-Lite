@@ -65,7 +65,7 @@ function SidebarContent({
 
       <div className="shrink-0 border-t border-sidebar-border p-3">
         {!collapsed && (
-          <p className="mt-2 px-1 text-[11px] text-muted-foreground">Meridian Admin Lite v1.0.0</p>
+          <p className="mt-2 px-1 text-[11px] text-muted-foreground">Meridian Admin Lite v1.0.1</p>
         )}
       </div>
     </div>

@@ -74,7 +74,7 @@ export function ChartCard({
   contentClassName?: string;
 }) {
   return (
-    <Card className={className}>
+    <Card className={cn("min-w-0", className)}>
       <CardHeader className="flex flex-row items-start justify-between space-y-0 pb-2">
         <div className="space-y-1.5">
           <CardTitle>{title}</CardTitle>

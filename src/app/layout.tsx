@@ -9,9 +9,24 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
   title: "Meridian Admin Lite — Analytics Dashboard Starter",
   description:
-    "A free Next.js analytics dashboard starter with charts, data tables and dark mode. One dashboard, MIT licensed.",
+    "A free, MIT-licensed Next.js analytics dashboard starter with charts, sortable data tables and dark mode. Runs with no backend.",
+  openGraph: {
+    type: "website",
+    title: "Meridian Admin Lite — Analytics Dashboard Starter",
+    description:
+      "A free, MIT-licensed Next.js analytics dashboard starter with charts, sortable data tables and dark mode. Runs with no backend.",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Meridian Admin Lite — Analytics Dashboard Starter" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Meridian Admin Lite — Analytics Dashboard Starter",
+    description:
+      "A free, MIT-licensed Next.js analytics dashboard starter with charts, sortable data tables and dark mode. Runs with no backend.",
+    images: ["/og.png"],
+  },
 };
 
 export default function RootLayout(props: LayoutProps<"/">) {

@@ -1,6 +1,9 @@
 {
   "name": "meridian-admin-lite",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "engines": {
+    "node": ">=20.9"
+  },
   "private": true,
   "scripts": {
     "dev": "next dev",
